@@ -20,7 +20,7 @@ Repositorio con los talleres desarrollados en la asignatura de Lógica de Progra
 | 4 | Tipos de datos en lógica de programación | Tipos de datos, variables y constantes | [Ver carpeta](./Taller%204%20Tipos%20de%20Datos%20en%20Logica%20de%20Programacion/) |
 | 5 | Pruebas de escritorio | Simulación paso a paso de algoritmos con tablas de memoria y pantalla | [Ver carpeta](./Taller%205%20Pruebas%20de%20Escritorio%20en%20Logica%20de%20Programacion/) |
 | 6 | Tablas de verdad | Operadores lógicos (Y, O, NO) y condiciones compuestas | [Ver carpeta](./Taller%206%20Tablas%20de%20Verdad%20y%20Operadores%20Logicos%20en%20Logica%20de%20Programacion/) |
-
+7 | Tablas de verdad – Ejercicios de clase | Ejercicios prácticos de clase sobre tablas de verdad | [Ver carpeta](./Tablas%20de%20verdad-ejercicios%20de%20clase/) |
 ## Estructura del repositorio
 
 ```text
@@ -32,3 +32,4 @@ Repositorio con los talleres desarrollados en la asignatura de Lógica de Progra
 ├── Taller 4 Tipos de Datos en Logica de Programacion/
 ├── Taller 5 Pruebas de Escritorio en Logica de Programacion/
 └── Taller 6 Tablas de Verdad y Operadores Logicos en Logica de Programacion/
+└── Tablas de verdad-ejercicios de clase/
